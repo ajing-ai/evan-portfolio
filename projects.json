@@ -1,5 +1,155 @@
 [
   {
+    "id": "jetour-g700-dubai",
+    "title": "JETOUR G700 — Global Launch",
+    "category": "Automotive / Global product launch",
+    "headline": "Beyond the Horizon.",
+    "description": "Launch presentation for the global debut of the JETOUR G700 in Dubai. The deck moves from desert landscapes and vehicle reveals to closer views of the exterior, interior materials and colour palette.",
+    "tags": [
+      "Launch presentation",
+      "Bilingual typography",
+      "Product storytelling"
+    ],
+    "note": "Dubai, UAE · November 2025. Selected English and Chinese slides from the launch deck.",
+    "cover": "assets/jetour-g700-dubai/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/jetour-g700-dubai/p001.webp",
+      "assets/jetour-g700-dubai/p002.webp",
+      "assets/jetour-g700-dubai/p003.webp",
+      "assets/jetour-g700-dubai/p004.webp",
+      "assets/jetour-g700-dubai/p005.webp",
+      "assets/jetour-g700-dubai/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "jetour-brazil-fan-festival",
+    "title": "JETOUR Global Fan Festival — Brazil",
+    "category": "Automotive / Panoramic event presentation",
+    "headline": "Journeyed by Passion.",
+    "description": "Panoramic keynote visuals for JETOUR's 2026 Global Fan Festival in Rio de Janeiro. The slides used Rio's landscapes to frame owner stories, road trips and the celebration of JETOUR clubs.",
+    "tags": [
+      "Panoramic layouts",
+      "Stage graphics",
+      "Community storytelling"
+    ],
+    "note": "Rio de Janeiro, Brazil · November 2026. Selected slides from three event presentations.",
+    "cover": "assets/jetour-brazil-fan-festival/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/jetour-brazil-fan-festival/p001.webp",
+      "assets/jetour-brazil-fan-festival/p002.webp",
+      "assets/jetour-brazil-fan-festival/p003.webp",
+      "assets/jetour-brazil-fan-festival/p004.webp",
+      "assets/jetour-brazil-fan-festival/p005.webp",
+      "assets/jetour-brazil-fan-festival/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "jetour-australia-media-preview",
+    "title": "JETOUR Australia — Media Preview",
+    "category": "Automotive / Media presentation",
+    "headline": "An introduction for Australian media.",
+    "description": "Presentation visuals for JETOUR's first Australian media preview in Sydney. Coastal imagery introduces the brand, followed by product comparisons, interior details and colour stories for the JETOUR 10 and JETOUR 20.",
+    "tags": [
+      "Media presentation",
+      "Product comparisons",
+      "Image-led layouts"
+    ],
+    "note": "Sydney, Australia · November 2026. Selected slides from the brand and vehicle-design presentations.",
+    "cover": "assets/jetour-australia-media-preview/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/jetour-australia-media-preview/p001.webp",
+      "assets/jetour-australia-media-preview/p002.webp",
+      "assets/jetour-australia-media-preview/p003.webp",
+      "assets/jetour-australia-media-preview/p004.webp",
+      "assets/jetour-australia-media-preview/p005.webp",
+      "assets/jetour-australia-media-preview/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "baidu-world-2023",
+    "title": "Baidu World 2023 — Xiaodu Showcase",
+    "category": "Technology / Panoramic event presentation",
+    "headline": "AI for the home and the classroom.",
+    "description": "Ultra-wide stage slides for the Xiaodu showcase at Baidu World 2023. Light gradients and product illustrations tie together the presentations of a home robot and an AI learning device.",
+    "tags": [
+      "Panoramic layouts",
+      "Product storytelling",
+      "Stage graphics"
+    ],
+    "note": "Beijing, China · October 2023. Selected Chinese-language slides from the Xiaodu presentation.",
+    "cover": "assets/baidu-world-2023/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/baidu-world-2023/p001.webp",
+      "assets/baidu-world-2023/p002.webp",
+      "assets/baidu-world-2023/p003.webp",
+      "assets/baidu-world-2023/p004.webp",
+      "assets/baidu-world-2023/p005.webp",
+      "assets/baidu-world-2023/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "vivo-vdc-2022",
+    "title": "vivo Developer Conference 2022 — AI Session",
+    "category": "Technology / Conference presentation",
+    "headline": "AI in everyday use.",
+    "description": "Presentation visuals for the AI session at vivo's 2022 developer conference. A blue visual system connects feature examples, mobile interface mockups, diagrams and a technology roadmap.",
+    "tags": [
+      "Conference presentation",
+      "Interface storytelling",
+      "Information design"
+    ],
+    "note": "November 2022. Selected Chinese-language slides from the artificial intelligence session.",
+    "cover": "assets/vivo-vdc-2022/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/vivo-vdc-2022/p001.webp",
+      "assets/vivo-vdc-2022/p002.webp",
+      "assets/vivo-vdc-2022/p003.webp",
+      "assets/vivo-vdc-2022/p004.webp",
+      "assets/vivo-vdc-2022/p005.webp",
+      "assets/vivo-vdc-2022/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "skyworth-q80",
+    "title": "SKYWORTH Q80 — TV Launch",
+    "category": "Consumer electronics / Panoramic product launch",
+    "headline": "Picture and sound on a panoramic stage.",
+    "description": "Panoramic presentation visuals for the SKYWORTH Q80 television. Product renders, display demonstrations and a diagram of the television's audio system give each feature its own stage moment.",
+    "tags": [
+      "Product presentation",
+      "Panoramic layouts",
+      "Feature visualization"
+    ],
+    "note": "Selected Chinese-language slides from the Q80 presentation.",
+    "cover": "assets/skyworth-q80/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/skyworth-q80/p001.webp",
+      "assets/skyworth-q80/p002.webp",
+      "assets/skyworth-q80/p003.webp",
+      "assets/skyworth-q80/p004.webp",
+      "assets/skyworth-q80/p005.webp",
+      "assets/skyworth-q80/p006.webp"
+    ],
+    "count": 6
+  },
+  {
     "id": "intel",
     "title": "Intel — AI Content Marketing Playbook",
     "category": "Editorial design / Technology communication",
