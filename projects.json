@@ -150,6 +150,130 @@
     "count": 6
   },
   {
+    "id": "changan-auto-shanghai-2025",
+    "title": "CHANGAN — Auto Shanghai 2025",
+    "category": "Automotive / Panoramic keynote",
+    "headline": "Three strategies on one stage.",
+    "description": "A panoramic keynote for CHANGAN at Auto Shanghai 2025. The slides connect the group's electrification, intelligent mobility and global expansion strategies with its vehicle lineup.",
+    "tags": [
+      "Panoramic stage visuals",
+      "Brand strategy",
+      "Product storytelling"
+    ],
+    "note": "Shanghai, China · April 2025. Selected Chinese-language slides from the brand presentation.",
+    "cover": "assets/changan-auto-shanghai-2025/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/changan-auto-shanghai-2025/p001.webp",
+      "assets/changan-auto-shanghai-2025/p002.webp",
+      "assets/changan-auto-shanghai-2025/p003.webp",
+      "assets/changan-auto-shanghai-2025/p004.webp",
+      "assets/changan-auto-shanghai-2025/p005.webp",
+      "assets/changan-auto-shanghai-2025/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "hangzhou-asian-games",
+    "title": "Hangzhou Asian Games — Commercial Presentation",
+    "category": "Sports / Commercial presentation",
+    "headline": "A shared platform for the Games.",
+    "description": "A commercial presentation about the value of the Hangzhou Asian Games. Venue imagery, maps and participation figures show the scale of the event and its relevance to potential partners.",
+    "tags": [
+      "Commercial presentation",
+      "Information design",
+      "Venue imagery"
+    ],
+    "note": "The 19th Asian Games, Hangzhou. Selected slides from the commercial deck.",
+    "cover": "assets/hangzhou-asian-games/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/hangzhou-asian-games/p001.webp",
+      "assets/hangzhou-asian-games/p002.webp",
+      "assets/hangzhou-asian-games/p003.webp",
+      "assets/hangzhou-asian-games/p004.webp",
+      "assets/hangzhou-asian-games/p005.webp"
+    ],
+    "count": 5
+  },
+  {
+    "id": "douyin-sports-white-paper",
+    "title": "Douyin — 2021 Sports Ecosystem White Paper",
+    "category": "Sports / Editorial design",
+    "headline": "How people follow sports on Douyin.",
+    "description": "An editorial presentation of research on sports content, creators and audiences on Douyin. Illustrated section openers, timelines and charts give the findings a consistent visual structure.",
+    "tags": [
+      "Editorial design",
+      "Data visualization",
+      "Research communication"
+    ],
+    "note": "Selected Chinese-language pages from the 2021 sports ecosystem white paper.",
+    "cover": "assets/douyin-sports-white-paper/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/douyin-sports-white-paper/p001.webp",
+      "assets/douyin-sports-white-paper/p002.webp",
+      "assets/douyin-sports-white-paper/p003.webp",
+      "assets/douyin-sports-white-paper/p004.webp",
+      "assets/douyin-sports-white-paper/p005.webp",
+      "assets/douyin-sports-white-paper/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "mingyang-30th-anniversary",
+    "title": "Mingyang — 30th Anniversary Strategy Presentation",
+    "category": "Clean energy / Corporate strategy",
+    "headline": "A roadmap for a wind energy group.",
+    "description": "A strategy presentation marking Mingyang's 30th anniversary. Diagrams, maps and wind turbine imagery present the company's international footprint, research capability and long-term plans.",
+    "tags": [
+      "Corporate presentation",
+      "Strategy visualization",
+      "Clean energy"
+    ],
+    "note": "Zhongshan, China · 2023. Selected Chinese-language slides from the strategy presentation.",
+    "cover": "assets/mingyang-30th-anniversary/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/mingyang-30th-anniversary/p001.webp",
+      "assets/mingyang-30th-anniversary/p002.webp",
+      "assets/mingyang-30th-anniversary/p003.webp",
+      "assets/mingyang-30th-anniversary/p004.webp",
+      "assets/mingyang-30th-anniversary/p005.webp",
+      "assets/mingyang-30th-anniversary/p006.webp"
+    ],
+    "count": 6
+  },
+  {
+    "id": "midea-laundry-launch",
+    "title": "Midea — 2023 Laundry Product Launch",
+    "category": "Home appliances / Panoramic product launch",
+    "headline": "Showing how the appliances fit.",
+    "description": "Panoramic product slides for Midea's 2023 laundry launch. Interior renders and dimensioned comparisons show how the washer and dryer fit into cabinetry and how their features work in everyday use.",
+    "tags": [
+      "Panoramic stage visuals",
+      "Product presentation",
+      "Feature visualization"
+    ],
+    "note": "Selected Chinese-language slides from the laundry product presentation.",
+    "cover": "assets/midea-laundry-launch/cover.webp",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "pages": [
+      "assets/midea-laundry-launch/p001.webp",
+      "assets/midea-laundry-launch/p002.webp",
+      "assets/midea-laundry-launch/p003.webp",
+      "assets/midea-laundry-launch/p004.webp",
+      "assets/midea-laundry-launch/p005.webp",
+      "assets/midea-laundry-launch/p006.webp"
+    ],
+    "count": 6
+  },
+  {
     "id": "intel",
     "title": "Intel — AI Content Marketing Playbook",
     "category": "Editorial design / Technology communication",
